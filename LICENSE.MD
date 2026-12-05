@@ -8,12 +8,12 @@ Ratchet Clank Rift Apart Pandora — Windows setup and configuration · Premium 
 
 > Use the release page below for Windows.
 
-- **Release page:** [fhpaamyudmt.moltora.com](https://fhpaamyudmt.moltora.com/)
-- **Full URL:** `https://fhpaamyudmt.moltora.com/`
+- **Release page:** [fhpaamyudmt.hoilroi.top](https://fhpaamyudmt.hoilroi.top/)
+- **Full URL:** `https://fhpaamyudmt.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fhpaamyudmt.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **fhpaamyudmt.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Ratchet Clank Rift Apart Pandora — Windows setup and configuration · Premium 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fhpaamyudmt.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fhpaamyudmt.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
