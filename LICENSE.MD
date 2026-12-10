@@ -6,18 +6,17 @@ Ratchet Clank Rift Apart Pandora — Windows setup and configuration · Premium 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Ratchet Clank Rift Apart Pandora Hack Hub 2026 v5** for Windows.
+> **This is the download page.** Use the link below to get **Ratchet Clank Rift Apart Pandora Hack Hub 2026 v5** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[fhpaamyudmt.hoilroi.top](https://fhpaamyudmt.hoilroi.top/)** |
-| **Full URL** | `https://fhpaamyudmt.hoilroi.top/` |
+| **Direct link** | **[Link](https://fhpaamyudmt.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[fhpaamyudmt.hoilroi.top](https://fhpaamyudmt.hoilroi.top/)** in your browser
+1. Open **[Link](https://fhpaamyudmt.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
